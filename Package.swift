@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "docscanner_ios",
-            url: "https://vbmobileidstorage.blob.core.windows.net/ios/DocScannerIOS/DocScanner-5.1.0.xcframework.zip",
-            checksum: "7fdb0d4858598976e834d99c579718c09521f2f9fac4da90be20e53afc5f5bf5"
+            url: "https://vbmobileidstorage.blob.core.windows.net/ios/DocScannerIOS/DocScanner-5.1.0_Signed.xcframework.zip",
+            checksum: "a5ec4d48cadb5cad8f0f9b499cf1b6e0b39eb367c68da77bc34e4228a23fd101"
         ),
         .target(
             name: "AMADocScanner",
